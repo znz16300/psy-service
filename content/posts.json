@@ -1,7 +1,7 @@
 {
   "intro": "Поради, новини й матеріали від Психологічної служби. Дописи розподілено за темами, а тему, що вас цікавить, можна вибрати нижче.",
-  "googleFormUrl": "",
-  "googleSheetCsvUrl": "",
+  "googleFormUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfnrUW7honZQXLnfinj_5nOkGwwWIKMqUcxt0Ziu-oZJi5A6Q/viewform?usp=publish-editor",
+  "googleSheetCsvUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQL_LI-5IZtQ8bPDWI3AWO6lXaInmPbVkm6-Whf33hdjbWkI17y-2cDkV1cjJCUun8Typs6nKTnxLc3/pub?gid=1587592965&single=true&output=csv",
   "topicEntryId": "",
   "topics": [
     { "id": "news", "icon": "📰", "title": "Новини служби", "text": "Що нового в роботі Психологічної служби." },
