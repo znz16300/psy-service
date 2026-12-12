@@ -1,7 +1,7 @@
 {
   "intro": "Фото із занять, тренінгів, акцій і подій Психологічної служби. Поділитися світлиною можна через форму: після перевірки модератором вона з'явиться тут.",
   "notice": "Публікуємо лише фото, на яких зображені люди дали згоду на оприлюднення (для дітей — за згодою батьків). Не надсилайте фото, що можуть образити чи ідентифікувати дитину в складній ситуації.",
-  "googleFormUrl": "",
-  "googleSheetCsvUrl": "",
+  "googleFormUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfH_JhlyD1jordEqAYj4YjfyiU8BAJ3EII3f64VkylhwqvVig/viewform?usp=publish-editor",
+  "googleSheetCsvUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTzw1rCG9-A0R5wa_VIPRjlpdpSY8XsIM-IKOHWpleIUZzYEwWMoTQ8ta3DwPRT_U4mNxr3U_1-tFHf/pub?output=csv",
   "albums": ["Тиждень психології", "Тренінги й заняття", "Акції та свята"]
 }
